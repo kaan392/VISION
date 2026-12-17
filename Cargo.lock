@@ -4291,7 +4291,7 @@ dependencies = [
  "indoc",
  "lopdf",
  "once_cell",
- "process-wrap 9.1.0",
+ "process-wrap",
  "rmcp",
  "schemars 1.2.3",
  "serde",
@@ -6632,7 +6632,7 @@ dependencies = [
  "oi-kit-context-management",
  "oi-kit-provider-types",
  "once_cell",
- "process-wrap 10.0.0",
+ "process-wrap",
  "regex",
  "reqwest",
  "rmcp",
@@ -7491,16 +7491,6 @@ dependencies = [
 
 [[package]]
 name = "process-wrap"
-version = "9.1.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2e842efad9119158434d193c6682e2ebee4b44d6ad801d7b349623b3f57cdf55"
-dependencies = [
- "indexmap 2.14.2",
- "nix",
-]
-
-[[package]]
-name = "process-wrap"
 version = "10.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0e3f4237d0e4741eb50bc5584db701f1299c85fa31ff0274dd6445e79dc42d12"
@@ -8141,7 +8131,7 @@ dependencies = [
  "pastey",
  "percent-encoding",
  "pin-project-lite",
- "process-wrap 10.0.0",
+ "process-wrap",
  "rand 0.10.4",
  "reqwest",
  "rmcp-macros",
